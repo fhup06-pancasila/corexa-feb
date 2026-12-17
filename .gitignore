@@ -1,0 +1,38 @@
+/docs/
+/.env
+/vendor/
+
+# Local environment and credentials
+/.env.*
+!/.env.example
+!/.env.*.example
+/auth.json
+
+# Installed dependencies and generated frontend assets
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+
+# Laravel runtime files
+/bootstrap/cache/*.php
+/bootstrap/cache/*.tmp
+/storage/app/private/
+/storage/app/public/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/testing/
+/storage/framework/views/
+/storage/logs/
+/storage/*.key
+/storage/pail/
+/database/*.sqlite
+/database/*.sqlite-*
+
+# Test, editor, and operating system files
+/.phpunit.cache/
+/.phpunit.result.cache
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
